@@ -24,6 +24,16 @@ claude --plugin-dir ./plugins/plainer-files
 
 In Claude Code, open `/mcp`, choose the Plainer server (`plugin:plainer-files:plainer`), then **Authenticate**. The [file connector release](https://github.com/fainir/plainer-code/releases/tag/plainer-files-v1.0.1) also includes the ChatGPT package.
 
+## Help test document scanning on iPhone and iPad
+
+Use a physical iPhone or iPad and a fresh guest workspace. [Join the Plainer iOS beta on TestFlight](https://testflight.apple.com/join/bnXYWrVp).
+
+1. Create a note with fictional text. In **All files**, choose **Scan document**. Cancel once and check that your note is still there.
+2. Scan a sheet marked “Plainer camera test.” Save and open the result. Choose **Download original**, save the PDF to Files, and reopen it there to check that the whole page is readable.
+3. Close and reopen Plainer. Check that both your note and scan are still there.
+
+Tell us your device model, iOS version, TestFlight build, and the last step you reached. You can share screenshots of your fictional test through TestFlight’s **Send Beta Feedback**. [Send test feedback to Plainer](https://plainer.app/contact?utm_source=github&utm_medium=readme&utm_campaign=plainer-ios-beta).
+
 ## Tech Stack
 
 **Backend:** Python 3.11, FastAPI, SQLAlchemy (async), PostgreSQL, Redis, Alembic migrations

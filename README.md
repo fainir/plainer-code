@@ -2,6 +2,8 @@
 
 AI-powered collaborative workspace with a Drive-like file system, real-time chat, and an AI agent that can read/write/organize your files.
 
+[Get Plainer for Android on Google Play](https://play.google.com/store/apps/details?id=app.plainer.mobile&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dplainer-android-guide).
+
 ## Use Plainer from Gemini CLI
 
 ```sh

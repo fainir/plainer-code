@@ -34,6 +34,16 @@ Use a physical iPhone or iPad and a fresh guest workspace. [Join the Plainer iOS
 
 Tell us your device model, iOS version, TestFlight build, and the last step you reached. You can share screenshots of your fictional test through TestFlight’s **Send Beta Feedback**. [Send test feedback to Plainer](https://plainer.app/contact?utm_source=github&utm_medium=readme&utm_campaign=plainer-ios-beta).
 
+### Check note sync between the beta and the web
+
+Check whether a note saved in the beta opens with the same text on the web.
+
+1. Sign in to the beta with your Plainer email and password so your test note can sync. If you’re new, choose **Create an account**, confirm your email, then return to the beta and sign in.
+2. While signed in, create a note named **Beta sync check** with one line of fictional text.
+3. On another device, sign in to Plainer on the web with the same account. Open **Beta sync check** from your files and compare the text. [Open Plainer on the web](https://plainer.app/signin).
+
+Tell us whether the note opened with the same text on both devices. If it didn’t, include the last step you reached and the build number shown for Plainer in TestFlight. [Send sync feedback to Plainer](https://plainer.app/contact?utm_source=github&utm_medium=readme&utm_campaign=plainer-ios-beta).
+
 ## Tech Stack
 
 **Backend:** Python 3.11, FastAPI, SQLAlchemy (async), PostgreSQL, Redis, Alembic migrations

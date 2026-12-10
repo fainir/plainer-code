@@ -18,6 +18,16 @@ Start a new Gemini CLI session and run `/mcp auth plainer`. Sign in to Plainer i
 
 The connection works on Plainer Free. The setup guide shows the scope choices and opens a sample dashboard. [Gemini setup](https://plainer.app/connections?client=gemini&utm_source=github&utm_medium=extension&utm_campaign=gemini_cli_extension)
 
+## Use Plainer from Cline
+
+Run this setup command in your terminal.
+
+```sh
+cline mcp add plainer --transport http https://plainer.app/mcp
+```
+
+Choose **OAuth**, leave the client ID blank and sign in to Plainer in your browser. Choose **Read files** to start, then ask Cline which files it can read. The connection is included on Plainer Free. [Cline setup and permissions](https://plainer.app/connections?client=cline&utm_source=github&utm_medium=readme&utm_campaign=plainer-cline-setup)
+
 ## Use Plainer from Claude
 
 Follow the [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) to add the custom connector and sign in to your Plainer account. Choose **Read files**, then ask Claude to find and summarize a project note. Choose **Edit files** when you want Claude to save a change. You can revoke access from Plainer’s Connections page. The connector works with Plainer Free.

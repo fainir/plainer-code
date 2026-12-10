@@ -44,11 +44,21 @@ In Claude Code, open `/mcp`, choose the Plainer server (`plugin:plainer-files:pl
 
 ## Try a read-only board snapshot
 
-Save the fictional sample as **board-status-snapshot.md**. In the guest workspace, open **File actions**, select **Create a file**, and choose the saved Markdown file. Check that the opened note says **10:00 UTC**. [Markdown sample](examples/board-status-snapshot.md) · [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot).
+Save the fictional sample as **board-status-snapshot.md**. In the guest workspace, choose **Upload files** and select the saved Markdown file. On a narrow screen, choose **New** and then **Upload files**. Check that the opened note says **10:00 UTC**. [Markdown sample](examples/board-status-snapshot.md) · [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot).
 
 For the remote trial, upload the sample in a Plainer test account containing only sample files. Connect ChatGPT and choose **Read files**. That grant covers files in the authorizing account. Ask for the capture time and the next step under **Review the pilot guide**. [ChatGPT setup and file permissions](https://plainer.app/connections?client=chatgpt&utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot#mcp-access-title).
 
 In Plainer, change the capture time to **10:05 UTC** and the next step to **Collect the first review result**. Ask the client to make a fresh file read and check both values. Then disconnect the client in **Connected clients** and verify that another fresh read fails. Use a fresh read for each check because the conversation can still show the earlier text.
+
+### Use a Shark Board import file
+
+If you already have the JSON used for a Shark Board agent import, you can turn that same file into a Markdown snapshot. From a local copy of this repository, run this with Node.js. [Shark Board import format](https://github.com/brick-24/ascii-kanban/blob/main/src/lib/agent-import.ts#L3-L25)
+
+```sh
+node examples/shark-board-snapshot.mjs board-import.json shark-board-snapshot.md
+```
+
+Choose a new output filename each time. The converter runs locally and writes the project name, lists, card titles and priorities. Review those fields before uploading the Markdown to Plainer. For a read-only remote trial, follow the steps above and use the generated note’s title, timestamp and one of its card titles. Generate a new snapshot when you have new import data.
 
 ## Help test document scanning on iPhone and iPad
 

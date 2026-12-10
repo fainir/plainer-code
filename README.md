@@ -10,6 +10,8 @@ Create a short fictional note in Plainer’s guest workspace. Close and reopen t
 
 ## Use Plainer from Gemini CLI
 
+Search for `plainer-files` in the [official Gemini CLI extensions gallery](https://geminicli.com/extensions/).
+
 ```sh
 gemini extensions install https://github.com/fainir/plainer-code
 ```

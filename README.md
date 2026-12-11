@@ -4,6 +4,14 @@ AI-powered collaborative workspace with a Drive-like file system, real-time chat
 
 [Get Plainer for iPhone and iPad on the App Store](https://apps.apple.com/app/plainer-notes-and-planning/id6835037562) · [Get Plainer for Android on Google Play](https://play.google.com/store/apps/details?id=app.plainer.mobile&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dplainer-android-guide).
 
+## Try a note on iPhone or iPad
+
+Open Plainer as a guest and create a short fictional note in **Drive**. Close and reopen the app, then find the note in **Drive**.
+
+Version 1.0.1 offers **Continue with Apple** and email sign-in. **Continue with Google** is available on iOS and iPadOS 17.4 or later. To try sync, sign in, create a second note, then open **Drive** on [plainer.app](https://plainer.app/signin) using the same account.
+
+[Share iPhone or iPad feedback](https://plainer.app/contact?utm_source=github&utm_medium=readme&utm_campaign=plainer-ios-first-note) with your OS version and whether your note reopened.
+
 ## Try a note on Android
 
 Create a short fictional note in Plainer’s guest workspace. Close and reopen the app, then find the note in Files. [Share Android feedback](https://plainer.app/contact?utm_source=github&utm_medium=readme&utm_campaign=plainer-android-first-note) with your Android version and whether the note reopened.

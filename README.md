@@ -80,6 +80,8 @@ node examples/cocyrus-markdown-export.mjs cocyrus-export.json cocyrus-note.md
 
 In Plainer, choose **Upload files** and open **cocyrus-note.md**. On a narrow screen, start with **New**. The note menu’s **Download** action saves a copy. [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-cocyrus-export).
 
+For reading notes, [try the fictional per-book Markdown fixture](examples/pageflick-notebook-check.md) with Unicode, a highlighted passage and two source links.
+
 ## Help test document scanning on iPhone and iPad
 
 Use a physical iPhone or iPad and a fresh guest workspace. [Join the Plainer iOS beta on TestFlight](https://testflight.apple.com/join/bnXYWrVp).

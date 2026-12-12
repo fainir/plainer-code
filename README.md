@@ -82,6 +82,8 @@ In Plainer, choose **Upload files** and open **cocyrus-note.md**. On a narrow sc
 
 For reading notes, [try the fictional per-book Markdown fixture](examples/pageflick-notebook-check.md) with Unicode, a highlighted passage and two source links.
 
+For a migration check, [try a fictional Notion Markdown and CSV export](examples/notion-export-check.md) with two linked pages, a table and a picture.
+
 For meeting notes, [try an original scratchpad and its separate reviewed draft](examples/samewave-meeting-note-check.md). Edit the draft and export both files to check that the original stays intact.
 
 For focus reviews, [check a weekly Markdown report](examples/growthtimer-focus-report-check.md) against a dated sample, then annotate the exported file.

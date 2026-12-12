@@ -1,0 +1,5 @@
+{
+  "page_title": "Board handoff",
+  "format": "document",
+  "markdown": "# Board handoff\n\nStart with the [café reference](https://example.com/review?view=notes&item=2#source).\n\n## Review\n\nTODO Verify the source\n\nDONE Keep the draft\n\n| Item | Result |\n| --- | --- |\n| Draft | Keep |\n\n~~~text\n# literal heading\n- [x] literal task\na | b\n~~~\n\nReview closes Friday.\n\n"
+}

@@ -68,6 +68,18 @@ node examples/shark-board-snapshot.mjs board-import.json shark-board-snapshot.md
 
 Choose a new output filename each time. The converter runs locally and writes the project name, lists, card titles and priorities. Review those fields before uploading the Markdown to Plainer. For a read-only remote trial, follow the steps above and use the generated note’s title, timestamp and one of its card titles. Generate a new snapshot when you have new import data.
 
+### Move a Cocyrus Markdown export into Plainer
+
+In a Cocyrus build that includes [Markdown export](https://github.com/cyrus-/cocyrus/pull/14), call **export_markdown** with **format** set to **document**, and provide a page or block ID. Save the JSON reply or its decoded Markdown export object as **cocyrus-export.json**.
+
+From a local copy of this repository, run the command below. It copies the returned Markdown string locally to a new file with its line endings and whitespace intact. You can substitute the [fictional sample](examples/cocyrus-export-sample.json) for your export. The helper accepts up to 12 MB of JSON and 1.5 MB of Markdown. For a longer note, export a smaller subtree.
+
+```sh
+node examples/cocyrus-markdown-export.mjs cocyrus-export.json cocyrus-note.md
+```
+
+In Plainer, choose **Upload files** and open **cocyrus-note.md**. On a narrow screen, start with **New**. The note menu’s **Download** action saves a copy. [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-cocyrus-export).
+
 ## Help test document scanning on iPhone and iPad
 
 Use a physical iPhone or iPad and a fresh guest workspace. [Join the Plainer iOS beta on TestFlight](https://testflight.apple.com/join/bnXYWrVp).

@@ -1,6 +1,6 @@
 # Test a Notion Markdown and CSV import
 
-Engram’s move-notes screen calls for a small fictional Notion export with a linked sub-page, a database and a picture. The [workshop export fixture](notion-workshop-export.zip) uses the names and directory layout in the open request. [Import requirements](https://github.com/pavitra14/engram/issues/60) · [Notion export format](https://www.notion.com/help/export-your-content#export-as-markdown-csv).
+The [workshop export fixture](notion-workshop-export.zip) is a small fictional Notion export with a linked sub-page, a database and a picture. It follows the layout described for Engram’s Notion importer. [Engram issue](https://github.com/pavitra14/engram/issues/60) · [Notion export format](https://www.notion.com/help/export-your-content#export-as-markdown-csv).
 
 ## Check the import
 
@@ -11,7 +11,9 @@ Engram’s move-notes screen calls for a small fictional Notion export with a li
 | Workshop tasks CSV | One database note with a three-column table and two data rows. The first task contains a comma inside its title. |
 | Floor sketch PNG | One picture, referenced from Workshop Plan. |
 
-In Engram’s planned flow, check the preview counts before importing. After choosing to import, check that these items are grouped under **Notion**. In the child note, open the link back to the parent. In Workshop Plan, verify that the picture renders. In the database note, check that **Set out chairs, then signs** remains one cell.
+Engram’s import planner returned two pages, one database and one picture when tested with this ZIP. [Tested parser version](https://github.com/pavitra14/engram/blob/2955cabc37f694585a1931b564c1de1cacadf145/src/lib/notion.logic.ts).
+
+On an Engram build with the Notion importer, check the preview before importing and look under **Notion** afterward. In the child note, open the link back to the parent. In Workshop Plan, verify that the picture renders. In the database note, check that **Set out chairs, then signs** remains one cell.
 
 ## Check an extracted Markdown page in Plainer
 

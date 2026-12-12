@@ -50,6 +50,10 @@ claude --plugin-dir ./plugins/plainer-files
 
 In Claude Code, open `/mcp`, choose the Plainer server (`plugin:plainer-files:plainer`), then **Authenticate**. The [file connector release](https://github.com/fainir/plainer-code/releases/tag/plainer-files-v1.0.1) also includes the ChatGPT package.
 
+## Build a source-linked wiki with Plainer
+
+Use the [Plainer Static Wiki skill](plugins/plainer-files/skills/plainer-static-wiki/SKILL.md) from a current checkout of the plugin. It reads dated source notes, compiles Markdown topic pages with citations and keeps a change log. The fictional fixture shows an older rule and its replacement. The local tests verify both claims and their source links.
+
 ## Try a read-only board snapshot
 
 Save the fictional sample as **board-status-snapshot.md**. In the guest workspace, choose **Upload files** and select the saved Markdown file. On a narrow screen, choose **New** and then **Upload files**. Check that the opened note says **10:00 UTC**. [Markdown sample](examples/board-status-snapshot.md) · [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot).

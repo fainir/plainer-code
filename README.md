@@ -84,6 +84,8 @@ For reading notes, [try the fictional per-book Markdown fixture](examples/pagefl
 
 For meeting notes, [try an original scratchpad and its separate reviewed draft](examples/samewave-meeting-note-check.md). Edit the draft and export both files to check that the original stays intact.
 
+For focus reviews, [check a weekly Markdown report](examples/growthtimer-focus-report-check.md) against a dated sample, then annotate the exported file.
+
 ## Help test document scanning on iPhone and iPad
 
 Use a physical iPhone or iPad and a fresh guest workspace. [Join the Plainer iOS beta on TestFlight](https://testflight.apple.com/join/bnXYWrVp).

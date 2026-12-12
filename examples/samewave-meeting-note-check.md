@@ -1,6 +1,6 @@
 # Keep the original meeting notes separate
 
-SameWave’s open request keeps the handwritten scratchpad apart from the transcript-grounded revision. This fictional example gives the two exports concrete expected outputs. [SameWave’s proposal](https://github.com/zjhch123/SameWave/issues/50).
+SameWave proposes keeping the writer’s scratchpad alongside a separate transcript-grounded revision. This fictional example gives the two exports concrete expected outputs. [SameWave’s proposal](https://github.com/zjhch123/SameWave/issues/50).
 
 | Time | Fictional transcript |
 |---|---|

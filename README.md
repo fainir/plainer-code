@@ -62,7 +62,7 @@ Save the fictional sample as **board-status-snapshot.md**. In the guest workspac
 
 For the remote trial, upload the sample in a Plainer test account containing only sample files. Follow the [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) or install [Plainer in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02a77f555c8191b2b94b9a5d7888a8). Choose **Read files** to connect the test account. That grant covers files in the authorizing account. [File permissions](https://plainer.app/connections?client=chatgpt&utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot#mcp-access-title)
 
-With Plainer enabled in the chat, ask “Read board-status-snapshot.md from Plainer now. What is the capture time and the next step under Review the pilot guide?” Expect **10:00 UTC** and **Ask one reviewer to run the example**.
+With Plainer enabled in the chat, ask “Read the note named board-status-snapshot in Plainer now. What is the capture time and the next step under Review the pilot guide?” Expect **10:00 UTC** and **Ask one reviewer to run the example**.
 
 When you come back, change the capture time to **10:05 UTC** and the next step to **Collect the first review result** in Plainer. Ask the same question in a fresh chat with Plainer enabled and check both values. Then disconnect the client in **Connected clients** and verify that another fresh read fails.
 

@@ -40,9 +40,9 @@ Choose **OAuth**, leave the client ID blank and sign in to Plainer in your brows
 
 ## Use Plainer from Claude
 
-Follow the [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) to add the custom connector and sign in to your Plainer account. Choose **Read files**, then ask Claude to find and summarize a project note. Choose **Edit files** when you want Claude to save a change. You can revoke access from Plainer’s Connections page. The connector works with Plainer Free.
+Open [Plainer in the Claude Directory](https://claude.ai/directory/plainer). For a first connection, choose **Connect**, sign in to your Plainer account and select **Read files**. Then select **Try in chat** and replace the starter message with the prompt in the [read-only board snapshot](#try-a-read-only-board-snapshot).
 
-Try the [read-only board snapshot](#try-a-read-only-board-snapshot) to check the first file read and pick up a fresh edit when you return.
+The connector works with Plainer Free. Choose **Edit files** when you want Claude to save a change. You can revoke access from Plainer’s Connections page. The [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) includes the server URL and instructions for a custom connection.
 
 To load the bundled skill and connector in Claude Code for one session, run this from a local copy of this repository.
 
@@ -60,7 +60,9 @@ Use the [Plainer Static Wiki skill](plugins/plainer-files/skills/plainer-static-
 
 Save the fictional sample as **board-status-snapshot.md**. In the guest workspace, choose **Upload files** and select the saved Markdown file. On a narrow screen, choose **New** and then **Upload files**. Check that the opened note says **10:00 UTC**. [Markdown sample](examples/board-status-snapshot.md) · [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot).
 
-For the remote trial, upload the sample in a Plainer test account containing only sample files. Follow the [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) or install [Plainer in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02a77f555c8191b2b94b9a5d7888a8). Choose **Read files** to connect the test account. That grant covers files in the authorizing account. [File permissions](https://plainer.app/connections?client=chatgpt&utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot#mcp-access-title)
+For the connected trial, upload the sample in a Plainer test account containing only sample files. Open [Plainer in Claude](https://claude.ai/directory/plainer) or install [Plainer in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02a77f555c8191b2b94b9a5d7888a8). Sign in to that test account and choose **Read files**. That grant covers files in the authorizing account. [File permissions](https://plainer.app/connections?client=chatgpt&utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot#mcp-access-title)
+
+For an existing connection, confirm it uses the test account. In Plainer’s **Connected clients**, the client should say **Can read files**.
 
 With Plainer enabled in the chat, ask “Read the note named board-status-snapshot in Plainer now. What is the capture time and the next step under Review the pilot guide?” Expect **10:00 UTC** and **Ask one reviewer to run the example**.
 

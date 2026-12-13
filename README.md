@@ -40,7 +40,7 @@ Choose **OAuth**, leave the client ID blank and sign in to Plainer in your brows
 
 ## Use Plainer from Claude
 
-Open [Plainer in the Claude Directory](https://claude.ai/directory/plainer) and add the connector. When prompted, sign in to your Plainer account and choose **Read files**. Then select **Try in chat** and replace the starter message with the prompt in the [read-only board snapshot](#try-a-read-only-board-snapshot).
+Open [Plainer in the Claude Directory](https://claude.ai/directory/plainer) and connect Plainer. When prompted, sign in to your Plainer account and choose **Read files**. Then select **Try in chat** and replace the starter message with the prompt in the [read-only board snapshot](#try-a-read-only-board-snapshot).
 
 The connector works with Plainer Free. Choose **Edit files** when you want Claude to save a change. You can revoke access from Plainer’s Connections page. The [Claude setup guide](https://plainer.app/connections?client=claude&utm_source=github&utm_medium=readme&utm_campaign=plainer-files-claude) includes the server URL and instructions for a custom connection.
 
@@ -61,6 +61,8 @@ Use the [Plainer Static Wiki skill](plugins/plainer-files/skills/plainer-static-
 Save the fictional sample as **board-status-snapshot.md**. In the guest workspace, choose **Upload files** and select the saved Markdown file. On a narrow screen, choose **New** and then **Upload files**. Check that the opened note says **10:00 UTC**. [Markdown sample](examples/board-status-snapshot.md) · [Open the guest workspace](https://plainer.app/try?utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot).
 
 For the connected trial, upload the sample in a Plainer test account containing only sample files. Open [Plainer in Claude](https://claude.ai/directory/plainer) or install [Plainer in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02a77f555c8191b2b94b9a5d7888a8). Sign in to that test account and choose **Read files**. That grant covers files in the authorizing account. [File permissions](https://plainer.app/connections?client=chatgpt&utm_source=github&utm_medium=readme&utm_campaign=plainer-board-snapshot#mcp-access-title)
+
+If Claude already has Plainer connected, confirm it uses the test account and check the **Read files** grant in Plainer’s **Connected clients** before running the sample.
 
 With Plainer enabled in the chat, ask “Read the note named board-status-snapshot in Plainer now. What is the capture time and the next step under Review the pilot guide?” Expect **10:00 UTC** and **Ask one reviewer to run the example**.
 

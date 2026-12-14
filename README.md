@@ -2,6 +2,8 @@
 
 AI-powered collaborative workspace with a Drive-like file system, real-time chat, and an AI agent that can read/write/organize your files.
 
+**Try Plainer in your browser.** [Open the Gantt template](https://plainer.app/templates/gantt-chart), choose **Try the sample calendar**, and add a task with a deadline. Refresh and reopen the task to verify its deadline. The sample needs no account.
+
 [Get Plainer for iPhone and iPad on the App Store](https://apps.apple.com/app/plainer-notes-and-planning/id6835037562) · [Get Plainer for Android on Google Play](https://play.google.com/store/apps/details?id=app.plainer.mobile&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dplainer-android-guide).
 
 ## Try a note on iPhone or iPad

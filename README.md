@@ -8,7 +8,9 @@ AI-powered collaborative workspace with a Drive-like file system, real-time chat
 
 ## Try a note on iPhone or iPad
 
-Open Plainer as a guest and create a short fictional note in **Drive**. Close and reopen the app, then find the note in **Drive**.
+[Try a note in your browser](https://plainer.app/welcome/ipad-note?utm_source=github&utm_medium=readme&utm_campaign=plainer-ipad-browser-note). Write a line, reload, and reopen the note from **Drive**. Guest notes stay in this browser.
+
+In the installed app, open Plainer as a guest and create a short fictional note in **Drive**. Close and reopen the app, then find the note in **Drive**.
 
 Version 1.0.1 offers **Continue with Apple** and email sign-in. **Continue with Google** is available on iOS and iPadOS 17.4 or later. To try sync, sign in, create a second note, then open **Drive** on [plainer.app](https://plainer.app/signin) using the same account.
 
